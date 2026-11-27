@@ -32,3 +32,6 @@ pip install numpy pandas matplotlib scikit-learn jupyter
 dataset link just in case: 
 https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
 
+---Github page names:
+Tekamer = Tamerlan Khalilbayov
+
