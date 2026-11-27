@@ -1,5 +1,5 @@
 # 4205-Group-4-fall-2026-Project
-martphone-Based Human Activity Recognition Using Machine Learning and PCA  
+Smartphone-Based Human Activity Recognition Using Machine Learning and PCA  
 
 
 
@@ -27,4 +27,8 @@ Install the required libraries if you don't have them:
 
 
 pip install numpy pandas matplotlib scikit-learn jupyter
+
+
+dataset link just in case: 
+https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
 
