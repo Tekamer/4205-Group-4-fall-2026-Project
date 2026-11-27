@@ -22,6 +22,9 @@ PCA_Project/
 
 
 
+
 Install the required libraries if you don't have them:
 
+
 pip install numpy pandas matplotlib scikit-learn jupyter
+
