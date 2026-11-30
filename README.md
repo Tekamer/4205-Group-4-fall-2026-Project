@@ -1,7 +1,7 @@
 # 4205-Group-4-fall-2026-Project
 Smartphone-Based Human Activity Recognition Using Machine Learning and PCA  
 
-
+There are 2 files, one is the PCA_experiment the other is the  PCA_experiment executed. The executed shows the graphs after running the note
 
 jupyter notebook PCA_experiment_TK.ipynb
 
