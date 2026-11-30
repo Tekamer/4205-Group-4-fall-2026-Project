@@ -3,10 +3,10 @@ Smartphone-Based Human Activity Recognition Using Machine Learning and PCA
 
 
 
+jupyter notebook PCA_experiment_TK.ipynb
 
 
-
-Download the file.
+Download the file if not in folder.
   make sure experiments in same folder with original dataset ZIP:    
 
 example: 
