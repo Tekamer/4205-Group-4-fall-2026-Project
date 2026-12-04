@@ -17,7 +17,7 @@ PCA_Project/
 
 │
 
-├── Tamerlan_Khalilbayov_PCA_Experiment.ipynb
+├── Tamerlan_Khalilbayov_PCA_executed.ipynb
 
 └── human+activity+recognition+using+smartphones.zip
 
